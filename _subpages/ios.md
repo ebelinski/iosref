@@ -258,3 +258,4 @@ These tables show the first and maximum version of iOS or iPadOS for each iPhone
 * [watchOS version by device](/watchos)
 * [tvOS version by device](/tvos)
 * [visionOS version by device](/visionos)
+* [OS versions by year](/os-by-year)

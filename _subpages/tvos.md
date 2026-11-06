@@ -120,3 +120,4 @@ The first Apple TV ran a modified version of Mac OS X 10.4 Tiger, also called "A
 * [iPadOS version by device](/ipados)
 * [watchOS version by device](/watchos)
 * [visionOS version by device](/visionos)
+* [OS versions by year](/os-by-year)

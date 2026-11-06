@@ -122,3 +122,4 @@ Information about vintage ({% include badge-vintage.html %}) and obsolete ({% in
 * [iPadOS version by device](/ipados)
 * [tvOS version by device](/tvos)
 * [visionOS version by device](/visionos)
+* [OS versions by year](/os-by-year)
