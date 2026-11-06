@@ -19,6 +19,10 @@ layout: default
 * [tvOS version by device](/tvos)
 * [visionOS version by device](/visionos)
 
+## OS by year
+
+* [OS versions by year](/os-by-year)
+
 ## OS by usage
 
 * [iOS version usage](/ios-usage)
