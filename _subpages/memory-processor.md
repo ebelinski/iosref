@@ -132,7 +132,7 @@ redirect_from:
         <td>{% include device.html name="iphone-11" %}</td>
       </tr>
       <tr>
-        <td>iPhone XS {% include badge-vintage.html %} / XS Max {% include badge-vintage.html %}</td>
+        <td>iPhone XS {% include badge-vintage.html %} / XS Max {% include badge-obsolete.html %}</td>
         <td rowspan="2">2018</td>
         <td rowspan="2">A12 Bionic</td>
       </tr>
@@ -167,7 +167,7 @@ redirect_from:
         <td rowspan="2">A9</td>
       </tr>
       <tr>
-        <td>iPhone 6s {% include badge-vintage.html %} / 6s Plus {% include badge-vintage.html %}</td>
+        <td>iPhone 6s {% include badge-vintage.html %} / 6s Plus {% include badge-obsolete.html %}</td>
         <td>2015</td>
       </tr>
       <tr>
