@@ -462,7 +462,7 @@ redirect_from:
       <tr>
         <td>{% include device.html name="apple-watch-ultra-4" display="Ultra 4" %}</td>
         <td rowspan="2">2026</td>
-        <td rowspan="2">Unknown</td>
+        <td rowspan="2">4 GB</td>
         <td rowspan="8">64 GB</td>
         <td rowspan="2">S11</td>
       </tr>
@@ -700,7 +700,7 @@ redirect_from:
       <tr>
         <td>{% include device.html name="homepod-mini-2" %}</td>
         <td>2026</td>
-        <td>Unknown</td>
+        <td>2 GB</td>
         <td>S10</td>
       </tr>
       <tr>
@@ -739,7 +739,7 @@ redirect_from:
       <tr>
         <td>{% include device.html name="apple-homeview" %} / {% include device.html name="apple-homeview-wall-mounted" display="Wall Mounted" %}</td>
         <td>2026</td>
-        <td>Unknown</td>
+        <td>8 GB</td>
         <td>A18</td>
       </tr>
     </tbody>
