@@ -23,6 +23,78 @@ body {
   margin: 0;
 }
 
+#promo {
+  --promo-hover-bg: rgba(0, 0, 0, 0.08);
+
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  padding-left: 0.5rem;
+  border: 1px solid #e6d36a;
+  border-radius: 5px;
+  background-color: #fff6bf;
+  color: #3d3500;
+  font-size: 0.9rem;
+  line-height: 1.3;
+
+  svg {
+    flex: none;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  .promo-text {
+    flex: 1;
+    padding: 0.35rem 0;
+  }
+
+  // Covers the whole promo, so that everything but the beta link and the
+  // dismiss button goes to the Flynote site.
+  .promo-link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+
+  .promo-beta,
+  button {
+    position: relative;
+    z-index: 1;
+  }
+
+  .promo-beta {
+    padding: 0.35rem 0;
+    text-decoration: underline;
+  }
+
+  .promo-beta,
+  .promo-nowrap {
+    white-space: nowrap;
+  }
+
+  button {
+    display: flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    align-self: stretch;
+    padding: 0;
+    border: 0;
+    border-radius: 4px;
+    background: none;
+    color: inherit;
+
+    &:hover {
+      background-color: var(--promo-hover-bg);
+    }
+  }
+}
+
 #site-footer {
   border-width: 1px 0 0 0;
   border-style: solid;
@@ -227,6 +299,14 @@ pre {
 @include color-mode(dark) {
   #site-title {
     border-color: $textDark;
+  }
+
+  #promo {
+    --promo-hover-bg: rgba(255, 255, 255, 0.12);
+
+    border-color: #766619;
+    background-color: #453b0c;
+    color: #ffefa0;
   }
 
   #site-footer {

@@ -1,0 +1,66 @@
+{%- comment -%}
+  Flynote promo. It is hidden until the script below decides to show it: on
+  every page view of the first three days that someone visits, and never again
+  once they dismiss it or follow one of its links. The script is inline, right
+  after the markup, so that the page doesn't jump when the promo appears.
+{%- endcomment -%}
+<div id="promo" role="complementary" aria-label="Flynote promotion" data-nosnippet hidden>
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v4a1 1 0 0 0 1 1h3l11 5V4L7 9H4a1 1 0 0 0-1 1z"/><path d="M7.5 15.5V19a1.5 1.5 0 0 0 1.5 1.5h.5A1.5 1.5 0 0 0 11 19v-2"/><path d="M21.5 10v4"/></svg>
+  <span class="promo-text"><a class="promo-link" href="https://flynote.io">New from Eugene: <strong>Flynote</strong> – elegant, <span class="promo-nowrap">end-to-end</span> encrypted notes with iCloud syncing</a> (<a class="promo-beta" href="https://testflight.apple.com/join/MQUMHZF6">open beta</a>)</span>
+  <button type="button" aria-label="Dismiss">
+    <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M1.5 1.5l9 9M10.5 1.5l-9 9"/></svg>
+  </button>
+</div>
+<script>
+  (function() {
+    var MAX_DAYS = 3;
+    var DAYS_KEY = "flynote-promo-days";
+    var LAST_DAY_KEY = "flynote-promo-last-day";
+    var DONE_KEY = "flynote-promo-done";
+    var promo = document.getElementById("promo");
+
+    // Storage can be unavailable (e.g. blocked by the browser). The promo then
+    // stays hidden, since a dismissal couldn't be remembered.
+    try {
+      if (localStorage.getItem(DONE_KEY)) return;
+
+      var today = new Date().toDateString();
+      if (localStorage.getItem(LAST_DAY_KEY) !== today) {
+        var days = Number(localStorage.getItem(DAYS_KEY)) || 0;
+        if (days >= MAX_DAYS) return;
+        localStorage.setItem(DAYS_KEY, days + 1);
+        localStorage.setItem(LAST_DAY_KEY, today);
+      }
+    } catch (error) {
+      return;
+    }
+
+    promo.hidden = false;
+
+    function markDone() {
+      try {
+        localStorage.setItem(DONE_KEY, "1");
+      } catch (error) {}
+    }
+
+    promo.querySelector("button").addEventListener("click", function() {
+      promo.hidden = true;
+      markDone();
+    });
+
+    promo.querySelectorAll("a").forEach(function(link) {
+      link.addEventListener("click", markDone);
+      // A middle click, which opens the link in a new tab.
+      link.addEventListener("auxclick", function(event) {
+        if (event.button === 1) markDone();
+      });
+    });
+
+    // Going back can restore a page as it was before the promo was done.
+    window.addEventListener("pageshow", function(event) {
+      if (event.persisted && localStorage.getItem(DONE_KEY)) {
+        promo.hidden = true;
+      }
+    });
+  })();
+</script>
