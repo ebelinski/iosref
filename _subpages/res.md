@@ -561,6 +561,6 @@ redirect_from:
 ## Further reading
 
 <ul>
-  <li><a href="https://www.paintcodeapp.com/news/ultimate-guide-to-iphone-resolutions">"The ultimate guide to iPhone resolutions" by PaintCode</a></li>
+  <li><a href="https://www.paintcodeapp.com/news/ultimate-guide-to-iphone-resolutions">"The ultimate guide to iPhone resolutions" by PaintCode</a> (covers models up to iPhone 11)</li>
   <li><a href="https://www.paintcodeapp.com/news/iphone-x-screen-demystified">"iPhone X screen demystified" by PaintCode</a></li>
 </ul>

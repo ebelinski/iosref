@@ -438,7 +438,7 @@ redirect_from:
       <th>Released</th>
       <th>Display type</th>
       <th>Always-on display</th>
-      <th><a href="https://developer.apple.com/library/content/documentation/General/Conceptual/WatchKitProgrammingGuide/Menus.html">Force Touch</a></th>
+      <th><a href="https://developer.apple.com/documentation/watchkit/wkinterfacecontroller/addmenuitem(with:title:action:)-1q2zj">Force Touch</a></th>
     </tr>
   </thead>
   <tbody>
