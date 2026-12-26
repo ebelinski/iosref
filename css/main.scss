@@ -24,32 +24,40 @@ body {
 }
 
 #promo {
-  --promo-hover-bg: rgba(0, 0, 0, 0.08);
+  --promo-text: #6b6b6b;
+  --promo-hover-bg: rgba(0, 0, 0, 0.06);
 
   position: relative;
   display: flex;
   align-items: center;
-  gap: 0.5rem;
-  margin-top: 0.75rem;
-  padding-left: 0.5rem;
-  border: 1px solid #e6d36a;
-  border-radius: 5px;
-  background-color: #fff6bf;
-  color: #3d3500;
+  gap: 0.75rem;
+  margin-top: 0.9rem;
+  padding-left: 0.75rem;
+  border: 1px solid #e4e4e4;
+  border-radius: 10px;
+  background-color: #f7f7f7;
+  color: var(--promo-text);
   font-size: 0.9rem;
-  line-height: 1.3;
+  line-height: 1.35;
 
-  svg {
+  img {
     flex: none;
-  }
-
-  a {
-    color: inherit;
+    border-radius: 22%;
   }
 
   .promo-text {
     flex: 1;
-    padding: 0.35rem 0;
+    padding: 0.6rem 0;
+  }
+
+  .promo-title {
+    display: block;
+    font-weight: bold;
+    color: var(--bs-body-color);
+  }
+
+  .promo-link {
+    color: inherit;
   }
 
   // Covers the whole promo, so that everything but the beta link and the
@@ -67,8 +75,7 @@ body {
   }
 
   .promo-beta {
-    padding: 0.35rem 0;
-    text-decoration: underline;
+    font-weight: bold;
   }
 
   .promo-beta,
@@ -76,16 +83,34 @@ body {
     white-space: nowrap;
   }
 
+  // The beta link follows the text on small screens, and moves to the right
+  // edge once there is room for it.
+  @media screen and (min-width: 768px) {
+    .promo-text {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .promo-link {
+      flex: 1;
+    }
+
+    .promo-beta {
+      padding: 0.35rem 0;
+    }
+  }
+
   button {
     display: flex;
     flex: none;
     align-items: center;
     justify-content: center;
-    width: 2rem;
+    width: 2.25rem;
     align-self: stretch;
     padding: 0;
     border: 0;
-    border-radius: 4px;
+    border-radius: 9px;
     background: none;
     color: inherit;
 
@@ -302,11 +327,11 @@ pre {
   }
 
   #promo {
-    --promo-hover-bg: rgba(255, 255, 255, 0.12);
+    --promo-text: #b0b0b0;
+    --promo-hover-bg: rgba(255, 255, 255, 0.1);
 
-    border-color: #766619;
-    background-color: #453b0c;
-    color: #ffefa0;
+    border-color: #444;
+    background-color: #2b2b2b;
   }
 
   #site-footer {

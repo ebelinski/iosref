@@ -5,10 +5,13 @@
   after the markup, so that the page doesn't jump when the promo appears.
 {%- endcomment -%}
 <div id="promo" role="complementary" aria-label="Flynote promotion" data-nosnippet hidden>
-  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v4a1 1 0 0 0 1 1h3l11 5V4L7 9H4a1 1 0 0 0-1 1z"/><path d="M7.5 15.5V19a1.5 1.5 0 0 0 1.5 1.5h.5A1.5 1.5 0 0 0 11 19v-2"/><path d="M21.5 10v4"/></svg>
-  <span class="promo-text"><a class="promo-link" href="https://flynote.io">New from Eugene: <strong>Flynote</strong> – elegant, <span class="promo-nowrap">end-to-end</span> encrypted notes with iCloud syncing</a> (<a class="promo-beta" href="https://testflight.apple.com/join/MQUMHZF6">open beta</a>)</span>
+  <img src="/assets/flynote-icon.png" alt="" width="36" height="36">
+  <span class="promo-text">
+    <a class="promo-link" href="https://flynote.io"><span class="promo-title">New from Eugene: Flynote</span> Elegant, <span class="promo-nowrap">end-to-end</span> encrypted notes with iCloud syncing.</a>
+    <a class="promo-beta" href="https://testflight.apple.com/join/MQUMHZF6">Join the beta</a>
+  </span>
   <button type="button" aria-label="Dismiss">
-    <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M1.5 1.5l9 9M10.5 1.5l-9 9"/></svg>
+    <svg width="10" height="10" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M1.5 1.5l9 9M10.5 1.5l-9 9"/></svg>
   </button>
 </div>
 <script>
