@@ -41,4 +41,3 @@ This table shows the first and maximum version of visionOS for each Apple Vision
 * [iPadOS version by device](/ipados)
 * [watchOS version by device](/watchos)
 * [tvOS version by device](/tvos)
-* [OS versions by year](/os-by-year)

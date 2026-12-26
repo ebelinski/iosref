@@ -184,4 +184,3 @@ Before iPadOS 13, iPadOS was known as iOS. Information about vintage ({% include
 * [watchOS version by device](/watchos)
 * [tvOS version by device](/tvos)
 * [visionOS version by device](/visionos)
-* [OS versions by year](/os-by-year)
