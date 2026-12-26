@@ -33,7 +33,7 @@ iphone-6s:
   status: vintage
 iphone-6s-plus:
   name: "iPhone 6s Plus"
-  status: vintage
+  status: obsolete
 iphone-7:
   name: "iPhone 7"
   status: vintage
@@ -57,7 +57,7 @@ iphone-xs:
   status: vintage
 iphone-xs-max:
   name: "iPhone XS Max"
-  status: vintage
+  status: obsolete
 iphone-11:
   name: "iPhone 11"
   status: normal

@@ -109,7 +109,7 @@ These tables show the first and maximum version of iOS or iPadOS for each iPhone
       <td>{% include device.html name="iphone-11" %}</td>
     </tr>
     <tr>
-      <td>iPhone XS {% include badge-vintage.html %} / XS Max {% include badge-vintage.html %}</td>
+      <td>iPhone XS {% include badge-vintage.html %} / XS Max {% include badge-obsolete.html %}</td>
       <td rowspan="2">2018</td>
       <td rowspan="2">{% include ios-version.html version="12" %}</td>
       <td rowspan="2">{% include ios-version.html version="18" %}</td>
@@ -137,7 +137,7 @@ These tables show the first and maximum version of iOS or iPadOS for each iPhone
       <td rowspan="2">{% include ios-version.html version="9" %}</td>
     </tr>
     <tr>
-      <td>iPhone 6s {% include badge-vintage.html %} / 6s Plus {% include badge-vintage.html %}</td>
+      <td>iPhone 6s {% include badge-vintage.html %} / 6s Plus {% include badge-obsolete.html %}</td>
       <td>2015</td>
     </tr>
     <tr>
