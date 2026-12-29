@@ -184,7 +184,7 @@ redirect_from:
     <tr>
       <td>{% include device.html name="iphone-se-gen-2" %}</td>
       <td class="current">7 MP</td>
-      <td rowspan="1" class="current">12 MP<br>OIS</td>
+      <td rowspan="1" class="current">12 MP<br>28 mm<br>OIS</td>
       <td rowspan="1">None</td>
     </tr>
     <tr>
@@ -228,7 +228,7 @@ redirect_from:
     </tr>
     <tr>
       <td>{% include device.html name="iphone-8" %}</td>
-      <td rowspan="1" class="current">7 MP</td>
+      <td rowspan="1" class="current">7 MP<br>32 mm</td>
       <td rowspan="1">None</td>
     </tr>
     <tr>
@@ -530,7 +530,7 @@ redirect_from:
     <tr>
       <td>{% include device.html name="ipod-touch-gen-5" %}</td>
       <td>2012</td>
-      <td rowspan="1" class="current">5 MP</td>
+      <td rowspan="1" class="current">5 MP <sup>1</sup></td>
     </tr>
     <tr>
       <td>{% include device.html name="ipod-touch-gen-4" %}</td>
@@ -555,6 +555,8 @@ redirect_from:
   </tbody>
 </table>
 </div>
+
+<sup>1</sup> The 16 GB iPod touch (gen 5) released in 2013 has no rear camera.
 
 ## Apple HomeView
 
