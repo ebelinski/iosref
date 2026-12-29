@@ -682,7 +682,7 @@ redirect_from:
   </table>
 </div>
 
-<sup>1</sup> Apple TV HD was known as the fourth generation Apple TV, before a rebranding in 2021.
+<sup>1</sup> Apple TV HD was known as the fourth generation Apple TV, before a rebranding in 2019.
 
 ## HomePod
 
