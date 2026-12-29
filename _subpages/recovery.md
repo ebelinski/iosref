@@ -30,9 +30,20 @@ redirect_from:
     <tbody>
       <tr>
         <td>
+          iPhone Duo
+        </td>
+        <td>
+          <ol class="mb-0">
+            <li>Press and hold the <strong>Side</strong> button.</li>
+            <li>Keep holding it until you see the recovery mode screen (a computer and cable icon).</li>
+          </ol>
+        </td>
+      </tr>
+      <tr>
+        <td>
           iPhone 8 and later<br>
           (including all iPhone X–18 models,<br>
-          iPhone Air, iPhone Duo <sup>1</sup>, and iPhone SE gen 2 &amp; 3)
+          iPhone Air, and iPhone SE gen 2 &amp; 3)
         </td>
         <td>
           <ol class="mb-0">
@@ -80,8 +91,6 @@ redirect_from:
     </tbody>
   </table>
 </div>
-
-<sup>1</sup> On iPhone Duo, <strong>Volume Up</strong> is the volume button nearest the <strong>Side</strong> button.
 
 ## iPad
 
@@ -134,7 +143,18 @@ redirect_from:
   <tbody>
     <tr>
       <td>
-        All iPod touches
+        iPod touch (gen 7)
+      </td>
+      <td>
+        <ol class="mb-0">
+          <li>Press and hold the <strong>Top</strong> and <strong>Volume Down</strong> buttons.</li>
+          <li>Keep holding them until you see the recovery mode screen.</li>
+        </ol>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        iPod touch (gen 6) and earlier
       </td>
       <td>
         <ol class="mb-0">
