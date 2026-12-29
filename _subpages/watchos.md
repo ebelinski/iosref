@@ -106,7 +106,7 @@ Information about vintage ({% include badge-vintage.html %}) and obsolete ({% in
     </tr>
     <tr>
       <td>{% include device.html name="apple-watch-series-0" %}<sup>1</sup></td>
-      <td>2014</td>
+      <td>2015</td>
       <td>1</td>
       <td>4</td>
     </tr>

@@ -551,7 +551,7 @@ redirect_from:
       </tr>
       <tr>
         <td>{% include device.html name="apple-watch-series-0" display="Series 0 <sup>1</sup>" %}</td>
-        <td>2014</td>
+        <td>2015</td>
         <td>S1</td>
       </tr>
     </tbody>
