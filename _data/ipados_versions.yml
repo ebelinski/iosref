@@ -11,13 +11,13 @@
     * Background tasks API
 "5":
   changes: |-
-    * Siri
     * iCloud
     * iMessage
     * ARC
     * UIKit storyboards
 "6":
   changes: |-
+    * Siri
     * Auto Layout
     * Apple Maps & Wallet
     * Do Not Disturb
@@ -48,9 +48,9 @@
     * Drag & Drop
     * Core ML & Vision
     * Files app & FileProvider framework
+    * Safe area layout guide
 "12":
   changes: |-
-    * Safe area layout guide
     * Siri Shortcuts
     * Create ML
 "13":
