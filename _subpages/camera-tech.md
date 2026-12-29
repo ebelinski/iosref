@@ -244,25 +244,28 @@ redirect_from:
     <tr>
       <td>{% include device.html name="iphone-se-gen-1" %}</td>
       <td rowspan="1" class="current">1.2 MP<br>31 mm</td>
-      <td rowspan="3" class="current">12 MP<br>29 mm</td>
+      <td class="current">12 MP<br>29 mm</td>
     </tr>
     <tr>
       <td>{% include device.html name="iphone-6s-plus" %}</td>
       <td rowspan="2">2015</td>
       <td rowspan="2" class="current">5 MP<br>31 mm</td>
+      <td class="current">12 MP<br>29 mm<br>OIS</td>
     </tr>
     <tr>
       <td>{% include device.html name="iphone-6s" %}</td>
+      <td class="current">12 MP<br>29 mm</td>
     </tr>
     <tr>
       <td>{% include device.html name="iphone-6-plus" %}</td>
       <td rowspan="2">2014</td>
       <td rowspan="3" class="current">1.2 MP<br>31 mm</td>
-      <td rowspan="3" class="current">8 MP<br>29 mm</td>
+      <td class="current">8 MP<br>29 mm<br>OIS</td>
       <td rowspan="10">None</td>
     </tr>
     <tr>
       <td>{% include device.html name="iphone-6" %}</td>
+      <td rowspan="2" class="current">8 MP<br>29 mm</td>
     </tr>
     <tr>
       <td>{% include device.html name="iphone-5s" %}</td>
