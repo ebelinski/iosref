@@ -19,7 +19,7 @@
   changes: |-
     * Siri
     * Auto Layout
-    * Apple Maps & Wallet
+    * Apple Maps
     * Do Not Disturb
 "7":
   changes: |-
@@ -71,7 +71,7 @@
     * SharePlay
 "16":
   changes: |-
-    * Live Activities & ActivityKit
+    * ActivityKit
     * Stage Manager
     * Virtual memory swap
     * NavigationStack
@@ -79,6 +79,7 @@
   changes: |-
     * SwiftData
     * Interactive Widgets
+    * Live Activities
 "18":
   changes: |-
     * Apple Intelligence
