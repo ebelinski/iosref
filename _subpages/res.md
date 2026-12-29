@@ -261,7 +261,7 @@ redirect_from:
         <td class="nowrap">1032 × 1376</td>
         <td rowspan="12">@2x</td>
         <td class="nowrap">2064 × 2752</td>
-        <td rowspan="4">3 : 4</td>
+        <td rowspan="2">3 : 4</td>
         <td rowspan="7">264</td>
       </tr>
       <tr>
@@ -280,6 +280,7 @@ redirect_from:
         <td rowspan="2">11"</td>
         <td class="nowrap">834 × 1210</td>
         <td class="nowrap">1668 × 2420</td>
+        <td rowspan="2">~ 7 : 10</td>
       </tr>
       <tr>
         <td>
@@ -394,7 +395,7 @@ redirect_from:
         <td>1.97"</td>
         <td>422 × 514</td>
         <td rowspan="10">~ 4 : 5</td>
-        <td rowspan="2">338</td>
+        <td rowspan="10">326</td>
       </tr>
       <tr>
         <td>
@@ -411,7 +412,6 @@ redirect_from:
         </td>
         <td>1.96"</td>
         <td>416 × 496</td>
-        <td rowspan="2">330</td>
       </tr>
       <tr>
         <td>
@@ -428,7 +428,6 @@ redirect_from:
         </td>
         <td>1.9"</td>
         <td>396 × 484</td>
-        <td rowspan="6">326</td>
       </tr>
       <tr>
         <td>
