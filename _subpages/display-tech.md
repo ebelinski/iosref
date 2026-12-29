@@ -33,7 +33,7 @@ redirect_from:
   </thead>
   <tbody>
     <tr>
-      <td>iPhone Duo</td>
+      <td>iPhone Duo <sup>1</sup></td>
       <td rowspan="3">2026</td>
       <td rowspan="13" class="current">OLED Retina</td>
       <td rowspan="25" class="current">Yes</td>
@@ -190,6 +190,8 @@ redirect_from:
 </table>
 </div>
 
+<sup>1</sup> iPhone Duo supports Apple Pencil (USB-C) with iOS 27.2 or later.
+
 ## iPad
 
 <div class="table-responsive">
@@ -256,7 +258,7 @@ redirect_from:
       <td rowspan="4">2022</td>
       <td>Liquid Retina XDR</td>
       <td rowspan="2" class="current">Yes</td>
-      <td rowspan="2">Pencil 2</td>
+      <td rowspan="2">Pencil 2<br>Pencil (USB-C)</td>
     </tr>
     <tr>
       <td>iPad Pro 11" (gen 4)</td>
@@ -273,7 +275,7 @@ redirect_from:
       <td>iPad Air (gen 5)</td>
       <td>Liquid Retina</td>
       <td class="current"><a href="https://developer.apple.com/videos/play/wwdc2017/821/">P3 wide color</a></td>
-      <td>Pencil 2</td>
+      <td>Pencil 2<br>Pencil (USB-C)</td>
     </tr>
     <tr>
       <td>iPad (gen 9)</td>
@@ -286,7 +288,7 @@ redirect_from:
       <td>iPad mini (gen 6)</td>
       <td>Liquid Retina</td>
       <td rowspan="4" class="current"><a href="https://developer.apple.com/videos/play/wwdc2017/821/">P3 wide color</a></td>
-      <td rowspan="4">Pencil 2</td>
+      <td rowspan="4">Pencil 2<br>Pencil (USB-C)</td>
     </tr>
     <tr>
       <td>iPad Pro 12.9" (gen 5)</td>
@@ -315,7 +317,7 @@ redirect_from:
       <td rowspan="2" class="current">Yes</td>
       <td rowspan="2" class="current">Yes</td>
       <td rowspan="2" class="current"><a href="https://developer.apple.com/videos/play/wwdc2017/821/">P3 wide color</a></td>
-      <td rowspan="2">Pencil 2</td>
+      <td rowspan="2">Pencil 2<br>Pencil (USB-C)</td>
     </tr>
     <tr>
       <td>iPad Pro 11" (gen 2)</td>
@@ -342,7 +344,7 @@ redirect_from:
       <td rowspan="3">2018</td>
       <td rowspan="2">Liquid Retina</td>
       <td rowspan="2" class="current">Yes</td>
-      <td rowspan="2">Pencil 2</td>
+      <td rowspan="2">Pencil 2<br>Pencil (USB-C)</td>
     </tr>
     <tr>
       <td>iPad Pro 11" (gen 1)</td>
@@ -527,13 +529,13 @@ redirect_from:
       <td>Series 1</td>
     </tr>
     <tr>
-      <td>Series 0<sup>1</sup></td>
+      <td>Series 0<sup>2</sup></td>
       <td>2014</td>
     </tr>
   </tbody>
 </table>
 
-<sup>1</sup> "Series 0" is a commonly used nickname for the first generation Apple Watch.
+<sup>2</sup> "Series 0" is a commonly used nickname for the first generation Apple Watch.
 
 ## iPod touch
 
